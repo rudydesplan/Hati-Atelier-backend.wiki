@@ -27,17 +27,22 @@ This project aims to provide a secure and robust API for managing a library of b
 
 ## Installation
 
-Clone the repository and install the necessary npm packages:
+Clone the repository  :
 
 ```bash
 git clone https://github.com/rudydesplan/Hati-Atelier-backend.git
 cd Hati-Atelier-backend
-npm install
+```
+
+Install the necessary npm packages:
+
+```bash
+npm install express winston mongoose jsonwebtoken dotenv jest supertest
 ```
 
 ## Usage
 
-### Initialize the Project
+### Initialize the Project 
 
 Create a `.env` file and specify the MongoDB URI and JWT secret:
 
