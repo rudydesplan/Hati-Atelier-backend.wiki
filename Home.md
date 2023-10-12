@@ -52,6 +52,34 @@ Run the server:
 npm start
 ```
 
+### Logging with Winston
+
+All logs are recorded in `logs.txt` in the root directory. The log types include information, warnings, and errors.
+
+### Data Models`
+
+- User: Includes `username`, `password`, and `role` (either 'admin' or 'user').
+
+- Book: Includes `title`, `author`, `pages`, `genre`, `published`, and `userId`.
+
+### API Endpoints
+
+- User Registration and Login
+
+`POST /users/register` : Register a new user
+
+`POST /users/login` : Log in and receive a JWT token
+
+- Books
+
+`POST /books` : Add a new book (Admin only)
+
+`GET /books` : Retrieve all books (Authenticated users)
+
+`GET /books/:id` : Retrieve a specific book (Authenticated users)
+
+`DELETE /books/:id` : Delete a book (Admin only)
+
 ## Error Handling
 
 The API has a robust error-handling mechanism. All errors are logged using Winston and responses are structured for clarity.
