@@ -37,7 +37,7 @@ cd Hati-Atelier-backend
 Install the necessary npm packages:
 
 ```bash
-npm install express winston mongoose jsonwebtoken dotenv jest supertest
+npm install express winston mongoose jsonwebtoken dotenv jest supertest bcrypt
 ```
 
 This will install the required packages that the project depends on:
@@ -55,6 +55,8 @@ This will install the required packages that the project depends on:
 `jest`: Testing framework
 
 `supertest`: HTTP assertion library
+
+`bcrypt` : 
 
 
 ## Usage
