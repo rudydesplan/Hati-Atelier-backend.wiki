@@ -40,6 +40,23 @@ Install the necessary npm packages:
 npm install express winston mongoose jsonwebtoken dotenv jest supertest
 ```
 
+This will install the required packages that the project depends on:
+
+`express`: Web framework for Node.js
+
+`winston`: Logging library
+
+`mongoose`: MongoDB object data modeling (ODM) library
+
+`jsonwebtoken`: JSON Web Token implementation
+
+`dotenv`: Environment variable loader
+
+`jest`: Testing framework
+
+`supertest`: HTTP assertion library
+
+
 ## Usage
 
 ### Initialize the Project 
